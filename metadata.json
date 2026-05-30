@@ -1,0 +1,6 @@
+{
+  "name": "UltraLauncher",
+  "description": "High-performance, feature-packed launcher featuring smart folders, dual drawer mode, terminal command-line, gesture engines, custom biometric app lock, OCR capabilities, and scrambled layout options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
